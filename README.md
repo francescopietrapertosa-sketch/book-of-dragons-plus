@@ -1,10 +1,15 @@
 <div align="center">
 
-# 🐉 Book of Dragons — Guida Anti-Panico
+# 🐉 Book of Dragons Plus — Guida Anti-Panico
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-5b8c2a?style=for-the-badge&logo=minecraft&logoColor=white)
 ![NeoForge](https://img.shields.io/badge/NeoForge-21.1.266-d86f2d?style=for-the-badge)
 ![Packwiz](https://img.shields.io/badge/Aggiornamenti-Automatici-3b82f6?style=for-the-badge)
+![Stato](https://img.shields.io/badge/Stato-Modpack%20in%20costruzione-f59e0b?style=for-the-badge)
+
+> [!WARNING]
+> **Modpack in fase di assemblaggio!**  
+> I file delle mod verranno caricati qui appena scegliamo insieme la lista definitiva. Intanto puoi già leggere i passaggi o preparare il launcher e Tailscale — quando l'admin dà il via libera, basterà premere **Avvia**! 🐉
 
 **Ehi, futuro domatore di draghi!** 🧭✨  
 Questa guida ti accompagna **un clic alla volta** per entrare nel server, **anche se non hai mai toccato Prism Launcher in vita tua** o l'ultima mod che hai installato risale al 2014.
@@ -62,7 +67,7 @@ Devi installarne **solo uno** (tranquillo, non serve la laurea):
 ## 🧱 Passo 2 — Crea l'istanza di gioco
 
 1. In alto a sinistra clicca **`Aggiungi istanza`**.
-2. Dalle un nome epico, tipo **`Book of Dragons`**.
+2. Dalle un nome epico, tipo **`Book of Dragons Plus`**.
 3. Al centro, sotto **Versione**, scegli **`1.21.1`**.
 4. In basso, sotto **Mod Loader**:
    - Spunta **NeoForge**.
@@ -73,7 +78,7 @@ Devi installarne **solo uno** (tranquillo, non serve la laurea):
 
 ## ☕ Passo 3 — Java 21 e un po' di RAM
 
-1. Fai **tasto destro sull'istanza `Book of Dragons` → `Modifica...`** *(oppure `Ctrl+I`)*.
+1. Fai **tasto destro sull'istanza `Book of Dragons Plus` → `Modifica...`** *(oppure `Ctrl+I`)*.
 2. Nel menu a sinistra clicca **`Impostazioni`**.
 3. Resta nella scheda **`Java`** (è già selezionata):
    - Spunta **`Installazione Java`**.
@@ -94,7 +99,7 @@ Devi installarne **solo uno** (tranquillo, non serve la laurea):
 Questo è il trucco che ti salva la vita: **d'ora in poi non dovrai mai più scaricare mod a mano**.
 
 1. Scarica **`packwiz-installer-bootstrap.jar`** da **[questa pagina](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest)**.
-2. Torna alla finestra principale di Prism Launcher, fai **tasto destro sull'istanza `Book of Dragons` → `Apri cartella`**.
+2. Torna alla finestra principale di Prism Launcher, fai **tasto destro sull'istanza `Book of Dragons Plus` → `Apri cartella`**.
 3. Entra nella sottocartella **`minecraft`** *(se ancora non esiste, creala o lancia l'istanza una volta e richiudila)*.
 4. Trascina **`packwiz-installer-bootstrap.jar`** dentro la cartella **`minecraft`**.
    - *Check veloce:* deve trovarsi in `.../instances/Book of Dragons/minecraft/packwiz-installer-bootstrap.jar`.
@@ -103,7 +108,7 @@ Questo è il trucco che ti salva la vita: **d'ora in poi non dovrai mai più sca
 7. Nel campo **`Comando di Pre-avvio`** *(il secondo campo, NON "Comando di pre-caricamento")*, copia e incolla **esattamente** questa riga (virgolette comprese, tutto su una riga sola):
 
 ```text
-"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/francescopietrapertosa-sketch/book-of-dragons-test-v1/main/pack.toml
+"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/francescopietrapertosa-sketch/book-of-dragons-plus/main/pack.toml
 ```
 
 8. Clicca **`Chiudi`**. 👏
@@ -131,11 +136,11 @@ Per sicurezza il server non è spalancato a tutto Internet, ma visibile solo al 
 
 ## 🎮 Passo 6 — Decollo!
 
-1. Su Prism Launcher fai doppio clic su **`Book of Dragons`** (oppure tasto destro → **`Avvia`**).
+1. Su Prism Launcher fai doppio clic su **`Book of Dragons Plus`** (oppure tasto destro → **`Avvia`**).
 2. Al primo avvio ci metterà un paio di minuti per scaricare e ordinare tutte le mod: il momento perfetto per prendere da bere 🥤.
 3. Dal menu principale di Minecraft:
    - **Multiplayer → Add Server**
-   - **Server Name:** `Book of Dragons`
+   - **Server Name:** `Book of Dragons Plus`
    - **Server Address:** l'indirizzo **`<IP_TAILSCALE>:25565`** che ti ha dato l'admin
    - Clicca **Done**… e poi **entra!** 🐉🔥
 
