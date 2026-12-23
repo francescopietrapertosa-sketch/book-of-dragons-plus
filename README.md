@@ -105,7 +105,7 @@ Questo è il trucco che ti salva la vita: **d'ora in poi non dovrai mai più sca
 7. Nel campo **`Comando di Pre-avvio`** *(il secondo campo, NON "Comando di pre-caricamento")*, copia e incolla **esattamente** questa riga (virgolette comprese, tutto su una riga sola):
 
 ```text
-"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/francescopietrapertosa-sketch/book-of-dragons-test-v1/main/pack.toml
+"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/francescopietrapertosa-sketch/book-of-dragons-plus/main/pack.toml
 ```
 
 8. Clicca **`Chiudi`**. 👏
