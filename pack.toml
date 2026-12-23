@@ -1,12 +1,12 @@
 name = "Book of Dragons Test v1"
 author = "France"
-version = "1.0.0-test"
+version = "1.0.3-test"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "a0202f20a003bb7f2c0fea51019d2f17e56f6af118fd8cd742ed166f9d5bb2e1"
+hash = "ca112fd4ad25f407599742f43dcab89ea88c389b2dd49bf21cd39e6e4406f751"
 
 [versions]
 minecraft = "1.21.1"

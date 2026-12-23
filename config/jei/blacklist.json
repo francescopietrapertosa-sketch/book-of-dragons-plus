@@ -1,0 +1,734 @@
+[
+    {
+        "version":  2
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:dm_helmet"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:dm_chestplate"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:dm_leggings"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:dm_boots"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:rm_helmet"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:rm_chestplate"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:rm_leggings"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:rm_boots"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:gem_helmet"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:gem_chestplate"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:gem_leggings"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:gem_boots"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:dm_pick"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:dm_axe"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:dm_shovel"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:dm_hoe"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:dm_sword"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:dm_hammer"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:dm_shears"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:rm_pick"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:rm_axe"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:rm_shovel"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:rm_hoe"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:rm_sword"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:rm_hammer"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:rm_shears"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:rm_katar"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:rm_morning_star"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:destruction_catalyst"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:hyperkinetic_lens"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:catalytic_lens"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:nova_catalyst"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:nova_cataclysm"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:mercurial_eye"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:swiftwolf_rending_gale"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:arcana_ring"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:ignition_ring"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:zero_ring"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:evertide_amulet"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:volcanite_amulet"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:life_stone"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:soul_stone"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:mind_stone"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:gem_of_eternal_density"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:black_hole_band"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:void_ring"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:harvest_goddess_band"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:watch_of_flowing_time"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:dm_pedestal"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:tome"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:dm_furnace"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:rm_furnace"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:black_alchemical_bag"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:blue_alchemical_bag"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:brown_alchemical_bag"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:cyan_alchemical_bag"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:gray_alchemical_bag"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:green_alchemical_bag"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:light_blue_alchemical_bag"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:light_gray_alchemical_bag"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:lime_alchemical_bag"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:magenta_alchemical_bag"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:orange_alchemical_bag"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:pink_alchemical_bag"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:purple_alchemical_bag"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:red_alchemical_bag"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:white_alchemical_bag"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "projecte:yellow_alchemical_bag"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "ironfurnaces:silver_furnace"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "ironfurnaces:upgrade_silver"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "ironfurnaces:upgrade_silver2"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "ironfurnaces:upgrade_gold2"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "ironfurnaces:rainbow_core"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "ironfurnaces:rainbow_plating"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "ironfurnaces:million_furnace"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "ironfurnaces:rainbow_coal"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "sophisticatedbackpacks:tank_upgrade"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "sophisticatedbackpacks:battery_upgrade"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "sophisticatedbackpacks:pump_upgrade"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "sophisticatedbackpacks:advanced_pump_upgrade"
+                                          }
+                       }
+    },
+    {
+        "hide_mode":  "WILDCARD",
+        "ingredient":  {
+                           "type":  "item_stack",
+                           "ingredient":  {
+                                              "id":  "sophisticatedbackpacks:xp_pump_upgrade"
+                                          }
+                       }
+    }
+]
