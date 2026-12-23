@@ -2,405 +2,405 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs-common.toml"
-hash = "d0a4f5d703e0e9756314bc97e7be72e8066702bd5294bd7e599a253def5f9023"
+hash = "245c03ddfbc326e48883d192289f669654826ca972112e511fad036f694e7555"
 
 [[files]]
 file = "config/bookofdragons-common.toml"
-hash = "44da009c1f444119e37bcf35f53bc13e74a0a4046c0770c1aad441a6c5572eaf"
+hash = "b1273f1ce3a731fccc1fcc1094bb61c6f7d5e337e1517161156f1731b9c64a80"
 
 [[files]]
 file = "config/ferritecore-mixin.toml"
-hash = "1356f9d52b2dcb2afa5a593e53c286d9c1c3778a6f8b1cf761953b185b7dce78"
+hash = "b6c85cb392f799ed932ffe8d6051f48a283a0df3f8674acf4f8d89341836e686"
 
 [[files]]
 file = "config/modernfix-common.toml"
-hash = "72ca2bcea2a9946a3a54842f14eff6f7b47d8fc96ef497c1b56406643b153fd7"
+hash = "ee24e2b1bc100942a1c605f996255742cd6a5bb3662877aa906bc301100ccf27"
 
 [[files]]
 file = "config/sophisticatedbackpacks-common.toml"
-hash = "390cb983090cdc5ba9013c0551fcde8ecf579040f970e33de5ecfc500841cb7f"
+hash = "ce60ba4ebdbb1ba959f3ee6be206f84f2221b8dc436140c92cda412ef33f10e6"
 
 [[files]]
 file = "mods/advancement-plaques-neo-forge.pw.toml"
-hash = "3fb6f625781175855dd6db843f2567b612bced72a3c7e0583fb22538184c03ec"
+hash = "91db0b25c911aaa83d4bf51631c936f6eb148e3b36b58515ae11d98af7379f6d"
 metafile = true
 
 [[files]]
 file = "mods/alex-s-mobs-unofficial-port.pw.toml"
-hash = "365451dbbb23e41ef6e0846eba1725e1e121602a862eb826b9d4fdd59cbeb95f"
+hash = "fb53bc6c0d543cd7e88a5faba1e3235dca6c556e0cf8c1a534bbdec581c3c2f8"
 metafile = true
 
 [[files]]
 file = "mods/alltheleaks-memory-leak-fix.pw.toml"
-hash = "5da4dec60ed6084abbb80bf8c809da1e5c17ffd9362fa8aa85c420644c995475"
+hash = "086cb09b402389a49e01f984e1898dd688b490fba4c42fef9ca274b5dc5f648a"
 metafile = true
 
 [[files]]
 file = "mods/appleskin.pw.toml"
-hash = "610f63e5307e08425185fd73966949506784ec4890ad5c112a5b3d8ea1242482"
+hash = "ede3f1a1a9966ecba76bd49ecc839ca1a726fcfa5686d7aad64a46854984db99"
 metafile = true
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
-hash = "ef7a6c1b9f623b3f2cea42a95289d640e6fd4e41278c528beca1cf5cc3f5d084"
+hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
 
 [[files]]
 file = "mods/balm.pw.toml"
-hash = "ce952092ab7b7e7f5bcffd26d661f549b50ab4f89bb6efd948804c4d4e9f1afa"
+hash = "fc8954e0d3fa66b917d2c84ee04d07b073a9eb6f719d09e1ff85527c1d61a10e"
 metafile = true
 
 [[files]]
 file = "mods/better-advancements.pw.toml"
-hash = "058287f345d5e7719048de55046a1845d28f1de387f569c72d8067714e88e0af"
+hash = "93c4acd165a291c6d1e69c27b05b2747afc926b38a414712263fbc95f42da323"
 metafile = true
 
 [[files]]
 file = "mods/better-combat-fabric-forge.pw.toml"
-hash = "56ae0605905f7134dff05b0b0c4d2a6ef8589e578863aa236f4a64662c7afa09"
+hash = "542b3c2de8922e13706ed4265700d193de4f977b0514da72437d8c19e95aea3a"
 metafile = true
 
 [[files]]
 file = "mods/biomes-o-plenty.pw.toml"
-hash = "c597b6e70b6f4241ffdcbd7cdafd736da9b5f9a71b334a085be2597f6bd42adc"
+hash = "f6f723c2d15da3b36a2c29408deb914f6c4bdbe4a20aa652f3f07642011fce8e"
 metafile = true
 
 [[files]]
 file = "mods/book-of-dragons.pw.toml"
-hash = "398bb41d0080feef1eab9619e7f51180c2d29490b299ab7eae0a60c5c52482a6"
+hash = "f5b3ec2cd8918bead12de30efac8b306055f29740a620e668848acec540c5dea"
 metafile = true
 
 [[files]]
 file = "mods/bookshelf.pw.toml"
-hash = "a6c72ca60e522692dae4cef8d5617b8104459daab8317c608d44c6412f708f75"
+hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
 metafile = true
 
 [[files]]
 file = "mods/c2me.pw.toml"
-hash = "2e007d09fdfeba639f091e4a71806ecc705d59946c2c7a5c0dd86421c593fe71"
+hash = "dbcd5bbbdfb0c6ca400e1f7d2770fac98486225b9993f3634dc93a90615ae06a"
 metafile = true
 
 [[files]]
 file = "mods/caelus-api.pw.toml"
-hash = "cb8a41809bf6773c3259df1cee6041bce1719ca46fa9295d21288887f4ebc781"
+hash = "992b0dca9683f225fc774d779762d18a009f2d82b9d051e7c0b55a33a95d9238"
 metafile = true
 
 [[files]]
 file = "mods/chat-heads.pw.toml"
-hash = "17f78e14528f67e388a956c1419d989846bc5498c148285915470a6b5b5e5d36"
+hash = "80455b28c3010ad153ccabc2998cb445b9854b26b386628243a9c8160b8d7e8e"
 metafile = true
 
 [[files]]
 file = "mods/chunk-loaders.pw.toml"
-hash = "04c2dcbfcc96cd779be5d9cdf6d2163e6e7f331044edc851f06f40eef7f26415"
+hash = "55bca8c3d631e8c7801081d6d2b00c23cb59a3c17bc7c6b03032aef421ab2c6c"
 metafile = true
 
 [[files]]
 file = "mods/citadel-unofficial-port.pw.toml"
-hash = "bbda4d14b4e412b6c74bdb42e9bebdc2955427a32a1609043067422e46fc9684"
+hash = "80d7af83c244304212b8d95ab2e3525b3eeae02f31e41474c2cdec2f4d370723"
 metafile = true
 
 [[files]]
 file = "mods/cloth-config-api-fabric-forge-neoforge.pw.toml"
-hash = "b2574efb63c56e4f357ee4d69913aa23a5df3b02a9d00a02298a2d5fd7a83401"
+hash = "494edf7bb790a30cd71e60297fbe1b4e3f3632342f37310771a7d3838e01972c"
 metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "fea55a2f27b3648291142370063566cd67782fc1912f36b062741e1df044ebe1"
+hash = "9d9802c9b8af95c7e98356371cad12a2d87b4609c7bafe36c63352e7d448b58c"
 metafile = true
 
 [[files]]
 file = "mods/controlling.pw.toml"
-hash = "c2a2f47ca44ea2a835e4864e03ea25fd3f78b6c85f3c2608bbf6cf0fe3bcf8e5"
+hash = "65c8086d2ec3d39acc7bd36c7a0306ccc43b602b38fa07d13291bc478ef7dfff"
 metafile = true
 
 [[files]]
 file = "mods/crafting-on-a-stick.pw.toml"
-hash = "f3a3139ecc73aa25d828d022f902b24608fd04e8d302896504b15144b3e6dd99"
+hash = "18b926c2d50b06ee28d11e09b22dd29060531045e998949ca89346072765301e"
 metafile = true
 
 [[files]]
 file = "mods/crafting-tweaks.pw.toml"
-hash = "87d419e9ed1c011fa7b563738021190bf9305f1f8dac28a467a1271e2fe037b2"
+hash = "b63999aa63a273098f42e22d8d5018c8617b8e2babdffc752d9aad3eefaaa76d"
 metafile = true
 
 [[files]]
 file = "mods/cristel-lib.pw.toml"
-hash = "ce022dca0479fccb6402ea41edc1d202ae3d415458f4485358a71dd009f57e6b"
+hash = "08a334ae5565e122d26b819cba16ce784776a10fe100ab2b22de72a5a2bac653"
 metafile = true
 
 [[files]]
 file = "mods/cupboard.pw.toml"
-hash = "1b255a9c5158931b3f583c16ed9e4a440c6962c0129b56a01723ec86fe5e98d5"
+hash = "55f8f5c6152e6c0ceb79d38ca741910665754d1ce0755234b09318923e586e43"
 metafile = true
 
 [[files]]
 file = "mods/curios-api.pw.toml"
-hash = "5982aa3f743da82e0c8f71c35df23d9a171e23ade8ce93c2268f5207655db7b1"
+hash = "ffb607db14b5e8c033abadd52ffe90b6050cce64e572f6eb82259b8989f789a9"
 metafile = true
 
 [[files]]
 file = "mods/double-doors.pw.toml"
-hash = "0b37a162cd716c8b56472d03b8c4a6e8a0181f28a4f3bd2a3929b1ff7a09eea9"
+hash = "d3c6f05de0c03ad9782c7eeaca201d687a4ea8abeb2d3bff852786e7b00cad13"
 metafile = true
 
 [[files]]
 file = "mods/elytra-slot.pw.toml"
-hash = "dc22ed8bc5b64d29c2c8c4f19850ff37d10c5d447301b3dbd3b13414b2d8b4fa"
+hash = "9e2b351f3cabb1252259f5383e6f2fec3e3d90534dbecddef4ed183eba42f35a"
 metafile = true
 
 [[files]]
 file = "mods/enchantment-descriptions.pw.toml"
-hash = "5cedaf2261eb72526130d7389a9976e2a0967a1a75e673ecfb314e07e8a3e4ca"
+hash = "889b8b58391e2e6652dd4e8f2c24b3119026a02a30bb3b9de264890f747581cf"
 metafile = true
 
 [[files]]
 file = "mods/explorer-s-compass.pw.toml"
-hash = "ced904bbdd11832f60d6f6080f500008adab40b1014aef5c41a1537c5469b4ec"
+hash = "0670ca65c7208aa8211883fae30c935f53cad38196aac46723b10e7bbc695113"
 metafile = true
 
 [[files]]
 file = "mods/explorify-dungeons-structures.pw.toml"
-hash = "c7116b6e89dba88d4ce5eee64f8bf2875e5f37dc44c36b055433008c90096ecb"
+hash = "7c48e0bc89c77aa8eabefb5430a7762a826917e8ac71e39c8170e3930c2d8350"
 metafile = true
 
 [[files]]
 file = "mods/fallingtree.pw.toml"
-hash = "d1950dc4c18ea31b0f26a019d19d8512a8376955016c70fe533eba2595b1b08a"
+hash = "5fe387bcad2d72c9bdd7047c19fed3959dcc65e2615e188ae743c517c08209df"
 metafile = true
 
 [[files]]
 file = "mods/fast-leaf-decay.pw.toml"
-hash = "f4911b4760695625dc4369b9f4666bdcffb115efaa4a610fb58ad64510c88ca4"
+hash = "e5c471aaab9047178ad25e91d28240fefd7b6e48d52af4274bc53239eb1da8c6"
 metafile = true
 
 [[files]]
 file = "mods/fauna-engine.pw.toml"
-hash = "aa9c11d617576371d2629c29dd5e07cbed6b9b70f33123ac0c9313aa7820d7d6"
+hash = "6251919333accc36c227e950bad46a7c811d8ebf493e36ea9e4ec5aeea400237"
 metafile = true
 
 [[files]]
 file = "mods/ferritecore-neo-forge.pw.toml"
-hash = "21b35a670a7ae92517052b24b2ae0c1a4665a366f3b3c7571040eeb8c58743cd"
+hash = "76b83944a7a3ce59961040d3bab555d22f560c4e6303a3b7d020e554008e1ff9"
 metafile = true
 
 [[files]]
 file = "mods/glitchcore.pw.toml"
-hash = "2fd95e8fc64280fc801bf785558ea4ddd1206684d641854725a1333a01e68096"
+hash = "fa2d61b9c6b4446bbad9767e20bbd43c8c1e25bf0f7ecc9a237bf995456d02f5"
 metafile = true
 
 [[files]]
 file = "mods/handcrafted.pw.toml"
-hash = "9bea3782285e9dafcccd88d817ab4a6505400955b5343f1b6df16fa29122c410"
+hash = "0004feab868f7b873c12db05aae0d0dac6c87b497490b48bb66480e7c8d0f340"
 metafile = true
 
 [[files]]
 file = "mods/iceberg-neo-forge.pw.toml"
-hash = "6b75b7f2cb8bbb3ba94cf60c1c2e3637eeb9345e2bde1b6d19f27fb4c792c0d8"
+hash = "792703b249546095c225782dd0a0c8d6a0d14ee8759227015e3dac8e1376ea05"
 metafile = true
 
 [[files]]
 file = "mods/immersive-ui.pw.toml"
-hash = "d1cff1061126868126a4692905722dbd04b485b13724aa291fcb2ed90e88c352"
+hash = "4a5e7ba2003a7c5df99905c4952c43e011f7b29a7fad9e20457a76a72e92fde2"
 metafile = true
 
 [[files]]
 file = "mods/inventory-hud.pw.toml"
-hash = "3b6b3f66b1f6f531f6238f438eed53022eb280a86f5ac7a924fb22e455f59b47"
+hash = "2ae267b42e3fa2aca2f67c9c788306e79a5981e8534306546a075ea3fd92e0f4"
 metafile = true
 
 [[files]]
 file = "mods/iris-shaders.pw.toml"
-hash = "01e76397dcdfc1977583465a0d1f9a7264068243aa2546fbf85eabb2d6d52afd"
+hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
 metafile = true
 
 [[files]]
 file = "mods/iron-chests.pw.toml"
-hash = "b76c101f63f76558f13c6cb4859fa8de748f98304751474939ac452de7bfccd9"
+hash = "dece537517d18acee6cb2d7078200f0476b5d7e2424676d1b290994fd40b2b48"
 metafile = true
 
 [[files]]
 file = "mods/iron-furnaces.pw.toml"
-hash = "6040e67ab39750f84dcef2a43b5c6e11c1ff1666f3ba658931be46ee31dd9240"
+hash = "cd73757a8c093f490d5c7673ad17f4404622a485234b79dc43efa0e67788d66e"
 metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
-hash = "087a42c3f98511846c6445351aa5fd6dea009707df2275794bf166fda0cd1d51"
+hash = "4de3e4a1a49e332c1ad313283e0403c4273b628d634c17a9ff0c9da3d6b67f9a"
 metafile = true
 
 [[files]]
 file = "mods/just-enough-breeding-jebr.pw.toml"
-hash = "58f2997b63e15ab64323395b9443fb2c84826ae719818da88cd6dc66ac73ee4d"
+hash = "febb802ecd4403956302e8550456847f1f9b10803e558171194ed60fdaf05dc3"
 metafile = true
 
 [[files]]
 file = "mods/just-enough-items-jei.pw.toml"
-hash = "5a45ba3f31ae01e90426179f6ad1ecdd0b81fe3b465af02189b6698581de5054"
+hash = "58333a1b7c35bd5940e63b498cf44da16b1f2464c73d72203d1fed84ccfd352a"
 metafile = true
 
 [[files]]
 file = "mods/just-zoom.pw.toml"
-hash = "95993f2d38c3c2f5a3ac1273443853edb0bbd90e32567c012f0bf92f0d3f957b"
+hash = "4c64dc39ebe1d44d39b5876848695d3f8d4670be71019509bf74905309ac2791"
 metafile = true
 
 [[files]]
 file = "mods/konkrete.pw.toml"
-hash = "cb980b1d7245815961507747d16702a7d4a5883778e11ceaed3e4340c8fee156"
+hash = "5707b722541648df013644f3b4d50083c77965d536f219df9fac5026f6103777"
 metafile = true
 
 [[files]]
 file = "mods/luckperms.pw.toml"
-hash = "d28f8bceb6f43ae1a9208491b827c9973b365361c96a615ea3d6dace22af2077"
+hash = "9841f632d41fcb419df78c70defb2a94b25c5c42758e9478a20297b1c1462c7f"
 metafile = true
 
 [[files]]
 file = "mods/mezzconfiggui.pw.toml"
-hash = "29df5259b78de47eb8599f9900e82fb837585c60d497cdced70a8742b12a2090"
+hash = "d4a8655b3296dbc0c247a14293d09c94384734e306ce640ff17ff026b65fea04"
 metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "9f4204c2a1087eb26e383f268de81fdf0f9c661a9f6cb8207018d35b001eaf8d"
+hash = "ef65836e005bd42a0f40df30a94eba1ad7ee5ed3194b11eafbeadc64edb44252"
 metafile = true
 
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
-hash = "8fb510d47dafc024cd08c0e80bfb59e192c354cb5db74c07dd146ee79fe8b885"
+hash = "6bc414cc0f2d4c078fe83f384d786343f701f371d657c5279b5b0df1595804bd"
 metafile = true
 
 [[files]]
 file = "mods/nature-s-compass.pw.toml"
-hash = "2d33555b1fd37949378fc7f2373ed2dd186dd41eef4367e4c52ad802cc02e99d"
+hash = "35acdf433fe8f8599f59975e848efdb717663c2c471d3a5dc18743799795a736"
 metafile = true
 
 [[files]]
 file = "mods/netherportalfix.pw.toml"
-hash = "6edd6af7b2d88e8690f7edcb080dc17ebe69789606992bb1d3fb6ddf29abf42f"
+hash = "78cf82fda4c8a7ea9556cf4481b43f38762151bcac0a09fd412f82d5f0883cc7"
 metafile = true
 
 [[files]]
 file = "mods/openblocks-elevator.pw.toml"
-hash = "b2300cc860e3425967226f8d3d03db3abdd1992c964dadc5ae708dc68404b39b"
+hash = "04cf2bc7c46e21abd3981bb90672aba4232bc13a5220c330e1817ec546981cd5"
 metafile = true
 
 [[files]]
 file = "mods/playeranimator.pw.toml"
-hash = "0ce5a698dfeed01077e4b4eca7176491a997364ee7ee475640e495e1647d2e04"
+hash = "93284ca7f2f23f0bb76d42b797cabf2aea1914ee9825bec82bf6ffe4c60dda0d"
 metafile = true
 
 [[files]]
 file = "mods/polymorph.pw.toml"
-hash = "5cd30923f8e867bc3a93b84d2c5853c9b6247d8287d276b993ad56629ebb07e1"
+hash = "152769b5dfbb92a836634e315898b23b6a555c60b6f05ddf38c00085f2b784f6"
 metafile = true
 
 [[files]]
 file = "mods/precise-enchanting-disenchanting.pw.toml"
-hash = "61f887a8995211e23ad386e88579048d230365ddfe9a779d13418fad5a23fda3"
+hash = "32c43beb6849128ddf308bf2606e663fdc9fc2eb0ce850e4e1f99ed60af4624f"
 metafile = true
 
 [[files]]
 file = "mods/prickle.pw.toml"
-hash = "98341e9765f45c38727a53e93600dbc25c678cf740a4a398e723fb07d5f49fcc"
+hash = "c99c5bac469e8d6ece5aae80f08635e3bbb8367f0c586b6288573c725faefe69"
 metafile = true
 
 [[files]]
 file = "mods/projecte.pw.toml"
-hash = "8cd33554bd04e0080463295df6765910d596c6cefe50ba31f075d272421641f1"
+hash = "bdca798ffe4124bf43ea13f1fa5f0593a7539762240edb56c47b1976b413ebc4"
 metafile = true
 
 [[files]]
 file = "mods/punchy-first-person-animations.pw.toml"
-hash = "df46f158d86408cc62fcd88ec22e9839b530aebdf2c56ade5034aea6dab27ee2"
+hash = "c474da7dfd398b8bdf3adaf0af71bdc38814f1d9f356bd06763b947a88f6ec2f"
 metafile = true
 
 [[files]]
 file = "mods/resource-gamma-util-fullbright.pw.toml"
-hash = "da4b633fa815863455e7c2d5efd546bd95d50c0e002eaf7af29f80c77616fc8f"
+hash = "0b06e7b4794e5ef2115d6580a5412a8f1d9e065e9f13683cb955aa0ccc5d142b"
 metafile = true
 
 [[files]]
 file = "mods/resourceful-lib.pw.toml"
-hash = "c1c0115c6c624471c08f94ca065bd6876505591df7eabde099a4868cf6397a13"
+hash = "c0b066684294c33972d562e0cb08ea17b2d31bcf86cd1d6c63b8e968f0eac7a2"
 metafile = true
 
 [[files]]
 file = "mods/searchables.pw.toml"
-hash = "c150b2a60128cad4bd32ea0d3106502241ad234f1ad355ad3b98d0ac82324589"
+hash = "ce9ddada6ffd55a512149cc474c6a453281a997a5fdf1b7b4a2cc73f875e704a"
 metafile = true
 
 [[files]]
 file = "mods/server-performance-smooth-chunk-save.pw.toml"
-hash = "1eccac2143bc478c9a81ac48b21a495c4d8c7f2a4a62eb9e170a3c03f60cd012"
+hash = "234a971a73102ad879aae250250ec29a2562b879134380427e9626ae895949b4"
 metafile = true
 
 [[files]]
 file = "mods/shatterlib-octolib.pw.toml"
-hash = "00a48f61d3ecc63e216482a9603fbb1725d4f03695a5d8be530adb8e959d2cd4"
+hash = "3230cc16beede0c179ac6e8caf549c9a899f1a90fa2280e4a8bc6eacfd457e94"
 metafile = true
 
 [[files]]
 file = "mods/skin-restorer.pw.toml"
-hash = "2bd7b15ecab81c092bda91207742ab52374b6a89c9539dce16b23ee8817e359d"
+hash = "1ea2b87ac61c3597950ca913227cac973c4f4ff87806a2f18ea14ba5691034c6"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "1ad76a785a33d3a5238739e681e5ad6547fd854d8d3649214ca7fc24ed5e0fb0"
+hash = "2a001cdb3d5ac4970d422914083c27380eba8ebd40dfd435754fe6566ba78beb"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "37eb19c482e4b87ba18e3eca24acb3054ccf7b3f358cc2f4deeb9664f224413e"
+hash = "a92eb8ece81a5134b9fd1d19d1735a58af1d189ad1fb0135e0cf713d35d36b81"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "30787d07590f7bd7466e5d1bffa451476386658b3ef757ea70a517eb82956554"
+hash = "8dfb0b7c7546a01911daff294b76a15e1db958579dce15d71e0ef68e8594bd65"
 metafile = true
 
 [[files]]
 file = "mods/spark.pw.toml"
-hash = "96762cd1dfbe4bf1c93cfd88c756f532eaeeb489ea4940463fac16e7c3f6d3fd"
+hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
 metafile = true
 
 [[files]]
 file = "mods/storage-drawers.pw.toml"
-hash = "33822a5309142bb24557f5d4c7763009321e917881cbe4fecdc570a64c7ebf0a"
+hash = "9f0cd1d096b591cb49077fbe4f95a1e24a93354cd9b4d77e74c49af2d29381cf"
 metafile = true
 
 [[files]]
 file = "mods/supermartijn642-s-config-lib.pw.toml"
-hash = "663305191dad72d9fb9bee97e36bcdc4ab41b2f98dedb8b628464f5d1cee3db0"
+hash = "62bd7012826fdcccf17a089055be67f87fb7335c88e73efc52bc9e51a1bf3188"
 metafile = true
 
 [[files]]
 file = "mods/supermartijn642-s-core-lib.pw.toml"
-hash = "cbeb2fa4916b593f70a3dae4c3276200515aa3f94e7645b5debdd166fa50959c"
+hash = "2c858567ef7b8f1f9cb8cb33917571d8027bc83b42e83ae38623a8f3af718e5f"
 metafile = true
 
 [[files]]
 file = "mods/terrablender-neoforge.pw.toml"
-hash = "cd22ecfd46cf50b58d62f411aa205937948b86cad5ecc4fe2ac33c42c906ded4"
+hash = "d77e4dc337b6090358c1ef01b0f99a8357e5279443e0e23e511de1be865c01c9"
 metafile = true
 
 [[files]]
 file = "mods/towns-and-towers.pw.toml"
-hash = "e77ad746d44f034026f4f9ced58ce6a6eb2f8655369256fa401e250d4598c51c"
+hash = "a9afe82b3d1b4975dd9f8b3272898450aeb29365678b3779059977301f88c101"
 metafile = true
 
 [[files]]
 file = "mods/true-infinity-bow.pw.toml"
-hash = "924a852a46fe2708a64c17e9e7c579aec483cf1762da0f08e62877edf5b1755d"
+hash = "35a04562d4c4c0c73b2b14a6bcb841a0223fc82a6cf6f7ecac8c0bb791a27869"
 metafile = true
 
 [[files]]
 file = "mods/xaero-s-minimap.pw.toml"
-hash = "1214055cd0bff07146741d9ac83a8815eab902a66650a6e415e447700c3daf4f"
+hash = "aba95d9a82a7cedda4c0ce936ead9c764d0ffbc10483f0648d022213df7bb703"
 metafile = true
 
 [[files]]
 file = "mods/xaero-s-world-map.pw.toml"
-hash = "4be832dfd0c961fc981fb6e47eeb95197bb33ac1a30a53516b787b32152f961f"
+hash = "f4bc20e3483a7a935b9ee674227aad73d24ecc4ea93e6c2d99955927a2197b20"
 metafile = true
