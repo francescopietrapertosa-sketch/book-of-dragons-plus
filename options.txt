@@ -47,7 +47,7 @@ hideSplashTexts:false
 mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
-narratorHotkey:true
+narratorHotkey:false
 resourcePacks:["serilum_mod_translations","bookofdragons_genetics_core","mod_resources","mod/punchy:resourcepacks/punchy","vanilla","file/Modded Swords x Punchy! 1.21.1 v1.3.2.zip","file/Joyful Motions.zip","file/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip","file/Better+Lanterns+v1.2(mc-1.21).zip","file/Dramatic Skys Demo 1.5.3.36.6.zip","file/Enchantment Glows v1.12.1.zip","file/Fast Better Grass.zip","file/FreshAnimations_v1.11.2_1.20.zip","file/LowOnFire 1.21.3.zip","file/§eTorches§8-§eReimagined§0_§8[v1.10]§0.zip","file/BookOfDragons_IT_v2.zip"]
 incompatibleResourcePacks:[]
 lastServer:
@@ -182,7 +182,7 @@ key_key.jade.show_overlay:key.keyboard.keypad.1
 key_key.jade.toggle_liquid:key.keyboard.keypad.2
 key_key.jade.show_recipes:key.keyboard.keypad.3
 key_key.jade.show_uses:key.keyboard.keypad.4
-key_key.jade.narrate:key.keyboard.keypad.5
+key_key.jade.narrate:key.keyboard.unknown
 key_key.jade.show_details:key.keyboard.left.shift
 key_key.curios.open.desc:key.keyboard.g
 key_gui.xaero_minimap_settings:key.keyboard.y
