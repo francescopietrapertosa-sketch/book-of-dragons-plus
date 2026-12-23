@@ -22,7 +22,7 @@ Questa guida ti accompagna **un clic alla volta** per entrare nel server, **anch
 | :--- | :--- |
 | 💻 **Un PC** | Windows (va bene anche macOS/Linux con gli stessi passaggi) |
 | 🧠 **RAM** | Almeno **8 GB** (meglio **16 GB+** per volare felici senza scatti) |
-| 🔑 **Invito Tailscale + IP** | Te li manda direttamente l'admin su WhatsApp/Telegram |
+| 🔑 **Invito Tailscale + IP** | Te li manda direttamente FRA su WhatsApp/Telegram |
 
 ---
 
