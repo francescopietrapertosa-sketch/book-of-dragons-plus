@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🐉 Book of Dragons — Guida Anti-Panico
+# 🐉 Book of Dragons — Guida Pratica
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-5b8c2a?style=for-the-badge&logo=minecraft&logoColor=white)
 ![NeoForge](https://img.shields.io/badge/NeoForge-21.1.266-d86f2d?style=for-the-badge)
