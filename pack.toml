@@ -1,0 +1,13 @@
+name = "Book of Dragons Test v1"
+author = "France"
+version = "1.0.0-test"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "a0202f20a003bb7f2c0fea51019d2f17e56f6af118fd8cd742ed166f9d5bb2e1"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.266"
