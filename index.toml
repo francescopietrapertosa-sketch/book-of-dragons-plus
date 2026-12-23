@@ -26,6 +26,10 @@ file = "config/modernfix-common.toml"
 hash = "ee24e2b1bc100942a1c605f996255742cd6a5bb3662877aa906bc301100ccf27"
 
 [[files]]
+file = "config/ProjectE/custom_emc.json"
+hash = "5aa31b08b996d0fe5a0d4206a536a4eb36c5b6ba28481d2c0ff5be56c803ff9d"
+
+[[files]]
 file = "config/sodium-options.json"
 hash = "99ab7a9fbeb99daef12b909e0375bf2620ebc258adc320279a7c7ef499f7467d"
 preserve = true
@@ -591,7 +595,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/BookOfDragons_IT_v2.zip"
-hash = "76a02ea4e369bc8addc69176f74485694077d6b7795edd09c981f0a2f24f2812"
+hash = "a3b574acc6082b1550ea7cd2c44585af41ece699a2417e31d3943d872e3f8a6f"
 
 [[files]]
 file = "resourcepacks/dramatic-skys.pw.toml"
