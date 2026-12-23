@@ -13,8 +13,18 @@ file = "config/ferritecore-mixin.toml"
 hash = "b6c85cb392f799ed932ffe8d6051f48a283a0df3f8674acf4f8d89341836e686"
 
 [[files]]
+file = "config/iris.properties"
+hash = "4d8e7fdb430221f0cb61256435c81a95e4c2c244bdb4b728abe445b279a44b88"
+preserve = true
+
+[[files]]
 file = "config/modernfix-common.toml"
 hash = "ee24e2b1bc100942a1c605f996255742cd6a5bb3662877aa906bc301100ccf27"
+
+[[files]]
+file = "config/sodium-options.json"
+hash = "99ab7a9fbeb99daef12b909e0375bf2620ebc258adc320279a7c7ef499f7467d"
+preserve = true
 
 [[files]]
 file = "config/sophisticatedbackpacks-common.toml"
@@ -403,4 +413,69 @@ metafile = true
 [[files]]
 file = "mods/xaero-s-world-map.pw.toml"
 hash = "f4bc20e3483a7a935b9ee674227aad73d24ecc4ea93e6c2d99955927a2197b20"
+metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "499e208498a646879db4c4dc58d1ad3e3caa6ad6202715a257170054117d7992"
+preserve = true
+
+[[files]]
+file = "resourcepacks/better-lanterns.pw.toml"
+hash = "17ea105b98d79a0be6ce20da3304f9ed1398c5d9d3ad24cea2c914a109ede78e"
+metafile = true
+
+[[files]]
+file = "resourcepacks/dramatic-skys.pw.toml"
+hash = "8f967b7e600898db0ee79dedf76eb5969df6c7ccec87f0b708445eed99ea8268"
+metafile = true
+
+[[files]]
+file = "resourcepacks/enchantment-glows.pw.toml"
+hash = "048c1f652ebf6ac86f79efa75523a81469262da76cfe05b103fa7d5f7f07739d"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fast-better-grass.pw.toml"
+hash = "b9362da7ce0d258d671a6b57177fe4816a326efda27ace533be93ce86c611857"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-animations.pw.toml"
+hash = "7d648da185edbb36c0f62ca2a323fd8a736fe41b0c016de15d40b32c29c13923"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-moves.pw.toml"
+hash = "32fe0fe8941110f8fba07ce7768faa1797de6b28e961ab65b483c380fc0a365a"
+metafile = true
+
+[[files]]
+file = "resourcepacks/joyful-motions.pw.toml"
+hash = "d48fee7b2022eba731d9c4312f159b0ef38d1301f8ed8e9a43ff91284904abc7"
+metafile = true
+
+[[files]]
+file = "resourcepacks/low-on-fire.pw.toml"
+hash = "347564c7db8830d5595e0c6cc3b7c4bb9d040cfd09272d672a969200cb24d3d0"
+metafile = true
+
+[[files]]
+file = "resourcepacks/modded-swords-x-punchy.pw.toml"
+hash = "83642feea1a7bc38eb1727b4356515735212655d0eed74066c423837dd2cc6bd"
+metafile = true
+
+[[files]]
+file = "resourcepacks/motschen-s-better-leaves.pw.toml"
+hash = "eb0b5f269171cd5b891d9bdf2c5da89698e21a71ffec1172ead75bc19411cbdc"
+metafile = true
+
+[[files]]
+file = "resourcepacks/torches-reimagined.pw.toml"
+hash = "e9f2da19131a19120af58713e31f2bdf34f2776b6920ebf28f36e39fa036905b"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-shaders-reimagined.pw.toml"
+hash = "5c17de8161b06a10dbd8e59645e7d7edfc583054009b5a787086d5f4fb1a77f1"
 metafile = true
