@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/logo.png" alt="Book of Dragons Plus" width="180" />
+
 # 🐉 Book of Dragons Plus — Guida Anti-Panico
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-5b8c2a?style=for-the-badge&logo=minecraft&logoColor=white)
