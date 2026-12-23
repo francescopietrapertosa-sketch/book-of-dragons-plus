@@ -22,7 +22,7 @@ Questa guida ti accompagna **un clic alla volta** per entrare nel server, **anch
 | :--- | :--- |
 | 💻 **Un PC** | Windows (va bene anche macOS/Linux con gli stessi passaggi) |
 | 🧠 **RAM** | Almeno **8 GB** (meglio **16 GB+** per volare felici senza scatti) |
-| 🔑 **Invito Tailscale + IP** | Te li manda direttamente FRA su WhatsApp/Telegram |
+| 🔑 **Invito Tailscale + IP** | Te li manda direttamente l'admin su WhatsApp/Telegram |
 
 ---
 
@@ -37,7 +37,7 @@ Devi installarne **solo uno** (tranquillo, non serve la laurea):
 ### 🟢 Hai Minecraft originale (Microsoft)
 1. Scarica **[Prism Launcher ufficiale](https://prismlauncher.org/download/)**.
 2. Installalo e aprilo.
-3. In alto a destra: **Accounts → Manage Accounts → Add Microsoft**.
+3. In alto a destra: **Account → Gestisci account → Aggiungi Microsoft** *(se in inglese: Accounts → Manage Accounts)*.
 4. Accedi con il tuo account. Fatto! 🎉
 
 </td>
@@ -47,7 +47,7 @@ Devi installarne **solo uno** (tranquillo, non serve la laurea):
 1. Scarica **[PrismLauncher-Cracked](https://github.com/Diegiwg/PrismLauncher-Cracked/releases)**  
    *(su Windows prendi il file `...Windows-MSVC-Setup-*.exe` o lo `.zip` portatile)*.
 2. Installalo (o estrai lo `.zip`) e aprilo.
-3. In alto a destra: **Accounts → Manage Accounts → Add Offline**.
+3. In alto a destra: **Account → Gestisci account → Aggiungi Offline** *(se in inglese: Accounts → Manage Accounts)*.
 4. Scrivi il **tuo nickname esatto** (senza spazi). Fatto! 🎉
 
 </td>
@@ -61,33 +61,31 @@ Devi installarne **solo uno** (tranquillo, non serve la laurea):
 
 ## 🧱 Passo 2 — Crea l'istanza di gioco
 
-1. In alto a sinistra clicca **Add Instance**.
+1. In alto a sinistra clicca **`Aggiungi istanza`**.
 2. Dalle un nome epico, tipo **`Book of Dragons`**.
-3. Al centro, sotto **Version**, scegli **`1.21.1`**.
+3. Al centro, sotto **Versione**, scegli **`1.21.1`**.
 4. In basso, sotto **Mod Loader**:
    - Spunta **NeoForge**.
    - Seleziona la versione esatta **`21.1.266`**.
-5. Clicca **OK**. *(Bravo, hai già fatto la parte noiosa!)*
+5. Clicca **`OK`**. *(Bravo, hai già fatto la parte noiosa!)*
 
 ---
 
 ## ☕ Passo 3 — Java 21 e un po' di RAM
 
-1. Seleziona **`Book of Dragons`** e clicca **Edit** (a destra, oppure tasto destro → **Edit**).
-2. Nel menu a sinistra clicca **Settings**.
-3. **Java** (fondamentale!):
-   - Spunta **Java installation**.
-   - Clicca **Auto-detect** e scegli una voce che inizi con **`21.`**
-   - *Non ce l'hai?* Clicca **Download Java** lì dentro (scegli Java 21) oppure scaricalo da **[adoptium.net](https://adoptium.net/temurin/releases/?version=21)**, poi riprova **Auto-detect**.
-4. **Memoria (RAM)**:
-   - Spunta **Memory** e regola i numeri così:
-     - 🖥️ **PC con 16 GB+ di RAM:** Minimum **`4096 MiB`** · Maximum **`6144 MiB`**
-     - 💻 **PC con 8 GB di RAM:** Minimum **`3072 MiB`** · Maximum **`4096 MiB`**
+1. Fai **tasto destro sull'istanza `Book of Dragons` → `Modifica...`** *(oppure `Ctrl+I`)*.
+2. Nel menu a sinistra clicca **`Impostazioni`**.
+3. Resta nella scheda **`Java`** (è già selezionata):
+   - Spunta **`Installazione Java`**.
+   - Clicca **`Rileva`** e scegli una voce che inizi con **`21.`**
+   - *Non ce l'hai?* Clicca **`Apri Downloader Java`** lì sotto (scegli Java 21) oppure scaricalo da **[adoptium.net](https://adoptium.net/temurin/releases/?version=21)**, poi riprova **`Rileva`**.
+4. Sotto **`Memoria`**:
+   - Spunta **`Memoria`** e regola i numeri così:
+     - 🖥️ **PC con 16 GB+ di RAM:** `Utilizzo Minimo Memoria` **`4096 MiB`** (`-Xms`) · `Utilizzo Massimo Memoria` **`6144 MiB`** (`-Xmx`)
+     - 💻 **PC con 8 GB di RAM:** `Utilizzo Minimo Memoria` **`3072 MiB`** (`-Xms`) · `Utilizzo Massimo Memoria` **`4096 MiB`** (`-Xmx`)
 
 > [!TIP]
 > Minecraft `1.21.1` è schizzinoso: vuole **solo Java 21**. Con Java 8, 17 o 25 si offende e non parte!
-
-*(Lascia pure aperta la finestra **Edit**, facciamo subito il Passo 4.)*
 
 ---
 
@@ -96,19 +94,19 @@ Devi installarne **solo uno** (tranquillo, non serve la laurea):
 Questo è il trucco che ti salva la vita: **d'ora in poi non dovrai mai più scaricare mod a mano**.
 
 1. Scarica **`packwiz-installer-bootstrap.jar`** da **[questa pagina](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest)**.
-2. Nella finestra **Edit** di Prism, clicca **Folder** (in basso a sinistra).
-3. Apri la cartella **`minecraft`** *(se ancora non esiste, creala o lancia l'istanza una volta e richiudila)*.
+2. Torna alla finestra principale di Prism Launcher, fai **tasto destro sull'istanza `Book of Dragons` → `Apri cartella`**.
+3. Entra nella sottocartella **`minecraft`** *(se ancora non esiste, creala o lancia l'istanza una volta e richiudila)*.
 4. Trascina **`packwiz-installer-bootstrap.jar`** dentro la cartella **`minecraft`**.
    - *Check veloce:* deve trovarsi in `.../instances/Book of Dragons/minecraft/packwiz-installer-bootstrap.jar`.
-5. Torna in Prism → **Edit → Settings → Custom Commands**.
-6. Spunta **Custom commands**.
-7. Nel campo **Pre-launch command**, copia e incolla **esattamente** questa riga (virgolette comprese, tutto su una riga sola):
+5. Torna su Prism → **tasto destro sull'istanza → `Modifica...`** → **`Impostazioni`** → scheda **`Comandi Personalizzati`**.
+6. Spunta **`Comandi Personalizzati`**.
+7. Nel campo **`Comando pre-avvio`**, copia e incolla **esattamente** questa riga (virgolette comprese, tutto su una riga sola):
 
 ```text
 "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/francescopietrapertosa-sketch/book-of-dragons-test-v1/main/pack.toml
 ```
 
-8. Clicca **Close**. 👏
+8. Clicca **`Chiudi`**. 👏
 
 > [!IMPORTANT]
 > **Se al primo avvio spunta una finestrella con dei link (mod CurseForge):**  
@@ -133,7 +131,7 @@ Per sicurezza il server non è spalancato a tutto Internet, ma visibile solo al 
 
 ## 🎮 Passo 6 — Decollo!
 
-1. Su Prism Launcher fai doppio clic su **`Book of Dragons`** (o premi **Launch**).
+1. Su Prism Launcher fai doppio clic su **`Book of Dragons`** (oppure tasto destro → **`Avvia`**).
 2. Al primo avvio ci metterà un paio di minuti per scaricare e ordinare tutte le mod: il momento perfetto per prendere da bere 🥤.
 3. Dal menu principale di Minecraft:
    - **Multiplayer → Add Server**
@@ -153,13 +151,13 @@ Clicca su una domanda per aprire la soluzione:
 <details>
 <summary><b>❌ Il gioco non parte / errore strano su Java</b></summary>
 <br>
-Torna al <b>Passo 3</b> e assicurati che sia selezionato <b>Java 21</b> (non 8, 17 o 25). Se non compare in Auto-detect, scaricalo da <a href="https://adoptium.net/temurin/releases/?version=21">adoptium.net</a>.
+Torna al <b>Passo 3</b> e assicurati che sia selezionato <b>Java 21</b> (non 8, 17 o 25). Se non compare cliccando <b>Rileva</b>, premi <b>Apri Downloader Java</b> oppure scaricalo da <a href="https://adoptium.net/temurin/releases/?version=21">adoptium.net</a>.
 </details>
 
 <details>
 <summary><b>🧩 Errore "Unable to access jarfile packwiz-installer-bootstrap.jar"</b></summary>
 <br>
-Il file non è nella cartella giusta o ha cambiato nome. Apri <b>Edit → Folder → <code>minecraft</code></b> e controlla che il file sia proprio lì dentro e si chiami esattamente <code>packwiz-installer-bootstrap.jar</code> (niente <code>(1)</code> o <code>.zip</code> in fondo!).
+Il file non è nella cartella giusta o ha cambiato nome. Nella finestra principale di Prism fai <b>tasto destro sull'istanza → Apri cartella → <code>minecraft</code></b> e controlla che il file sia proprio lì dentro e si chiami esattamente <code>packwiz-installer-bootstrap.jar</code> (niente <code>(1)</code> o <code>.zip</code> in fondo!).
 </details>
 
 <details>
