@@ -99,8 +99,8 @@ Questo è il trucco che ti salva la vita: **d'ora in poi non dovrai mai più sca
 4. Trascina **`packwiz-installer-bootstrap.jar`** dentro la cartella **`minecraft`**.
    - *Check veloce:* deve trovarsi in `.../instances/Book of Dragons/minecraft/packwiz-installer-bootstrap.jar`.
 5. Torna su Prism → **tasto destro sull'istanza → `Modifica...`** → **`Impostazioni`** → scheda **`Comandi Personalizzati`**.
-6. Spunta **`Comandi Personalizzati`**.
-7. Nel campo **`Comando pre-avvio`**, copia e incolla **esattamente** questa riga (virgolette comprese, tutto su una riga sola):
+6. Spunta **`Sovrascrivi Impostazioni Globali`**.
+7. Nel campo **`Comando di Pre-avvio`** *(il secondo campo, NON "Comando di pre-caricamento")*, copia e incolla **esattamente** questa riga (virgolette comprese, tutto su una riga sola):
 
 ```text
 "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/francescopietrapertosa-sketch/book-of-dragons-test-v1/main/pack.toml
