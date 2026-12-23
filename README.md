@@ -1,145 +1,209 @@
-# Guida di Installazione — Book of Dragons (NeoForge 1.21.1)
+<div align="center">
 
-Benvenuto! Questa guida ti spiega **passo dopo passo** come installare il launcher, scaricare automaticamente tutte le mod del server e collegarti per giocare insieme — **anche se non hai mai usato Prism Launcher o installato un modpack in vita tua**.
+# 🐉 Book of Dragons — Guida Anti-Panico
 
-> **Tempo richiesto:** circa 5–10 minuti la prima volta.
-> Dopo questo setup iniziale, **non dovrai più scaricare nulla a mano**: ogni volta che apri il gioco, il launcher aggiornerà le mod e le configurazioni automaticamente!
+![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-5b8c2a?style=for-the-badge&logo=minecraft&logoColor=white)
+![NeoForge](https://img.shields.io/badge/NeoForge-21.1.266-d86f2d?style=for-the-badge)
+![Packwiz](https://img.shields.io/badge/Aggiornamenti-Automatici-3b82f6?style=for-the-badge)
+
+**Ehi, futuro domatore di draghi!** 🧭✨  
+Questa guida ti accompagna **un clic alla volta** per entrare nel server, **anche se non hai mai toccato Prism Launcher in vita tua** o l'ultima mod che hai installato risale al 2014.
+
+*⏱️ Tempo stimato: 5–10 minuti la prima volta (meno di preparare una pizza surgelata).*  
+*Poi sarà tutto **automatico**: clicchi Play e via!*
+
+</div>
 
 ---
 
-## Prima di iniziare: cosa ti serve
-- Un PC Windows (va bene anche macOS/Linux con gli stessi passaggi).
-- Almeno **8 GB di RAM** (consigliati 16 GB o più).
-- Il **nome utente** con cui vuoi giocare (mandalo all'admin del server per farti aggiungere alla whitelist, se attiva).
-- Il **link di invito Tailscale** e l'**indirizzo IP del server** che ti manderà l'admin.
+## 🎒 Prima di partire: cosa ti serve nello zaino
+
+| Oggetto | Dettagli |
+| :--- | :--- |
+| 💻 **Un PC** | Windows (va bene anche macOS/Linux con gli stessi passaggi) |
+| 🧠 **RAM** | Almeno **8 GB** (meglio **16 GB+** per volare felici senza scatti) |
+| 🏷️ **Il tuo Nickname** | Mandalo all'admin (così ti mette in whitelist se è attiva) |
+| 🔑 **Invito Tailscale + IP** | Te li manda direttamente l'admin su WhatsApp/Telegram |
 
 ---
 
-## Passo 1 — Scegli e installa il Launcher
+## 🚀 Passo 1 — Scegli il tuo Launcher
 
-Devi installare **solo uno** dei due programmi qui sotto, a seconda del tuo account:
+Devi installarne **solo uno** (tranquillo, non serve la laurea):
 
-### Opzione A — Hai Minecraft originale (account Microsoft)
-1. Vai su [prismlauncher.org/download](https://prismlauncher.org/download/) e scarica **Prism Launcher** per il tuo sistema operativo.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🟢 Hai Minecraft originale (Microsoft)
+1. Scarica **[Prism Launcher ufficiale](https://prismlauncher.org/download/)**.
 2. Installalo e aprilo.
-3. In alto a destra clicca su **Accounts → Manage Accounts → Add Microsoft** e accedi con il tuo account Microsoft.
+3. In alto a destra: **Accounts → Manage Accounts → Add Microsoft**.
+4. Accedi con il tuo account. Fatto! 🎉
 
-### Opzione B — Non hai Minecraft originale (Non-Premium)
-1. Vai sulla pagina delle release di [Diegiwg/PrismLauncher-Cracked](https://github.com/Diegiwg/PrismLauncher-Cracked/releases).
-2. Scarica il file per il tuo sistema operativo (su Windows di solito `PrismLauncher-Windows-MSVC-Setup-*.exe` oppure la versione Portable `.zip`).
-3. Installalo (o estrai lo `.zip`) e aprilo.
-4. In alto a destra clicca su **Accounts → Manage Accounts → Add Offline**, scrivi il **tuo nickname** esatto (senza spazi) e conferma.
+</td>
+<td width="50%" valign="top">
 
-> Entrambe le versioni funzionano esattamente nello stesso modo per tutti i passaggi successivi!
+### 🟣 Non hai Minecraft originale (Non-Premium)
+1. Scarica **[PrismLauncher-Cracked](https://github.com/Diegiwg/PrismLauncher-Cracked/releases)**  
+   *(su Windows prendi il file `...Windows-MSVC-Setup-*.exe` o lo `.zip` portatile)*.
+2. Installalo (o estrai lo `.zip`) e aprilo.
+3. In alto a destra: **Accounts → Manage Accounts → Add Offline**.
+4. Scrivi il **tuo nickname esatto** (senza spazi). Fatto! 🎉
+
+</td>
+</tr>
+</table>
+
+> [!NOTE]
+> Da qui in poi i passaggi sono **identici** per tutti! Non importa quale dei due hai scelto.
 
 ---
 
-## Passo 2 — Crea l'istanza di gioco
+## 🧱 Passo 2 — Crea l'istanza di gioco
 
-1. Nella finestra principale di Prism Launcher, clicca in alto a sinistra su **Add Instance**.
-2. Scrivi un nome a piacere, ad esempio: `Book of Dragons`.
-3. Nella sezione **Version** (al centro):
-   - Seleziona **`1.21.1`**.
-4. Nella sezione **Mod Loader** (in basso):
+1. In alto a sinistra clicca **Add Instance**.
+2. Dalle un nome epico, tipo **`Book of Dragons`**.
+3. Al centro, sotto **Version**, scegli **`1.21.1`**.
+4. In basso, sotto **Mod Loader**:
    - Spunta **NeoForge**.
    - Seleziona la versione esatta **`21.1.266`**.
-5. Clicca **OK**.
+5. Clicca **OK**. *(Bravo, hai già fatto la parte noiosa!)*
 
 ---
 
-## Passo 3 — Imposta Java 21 e la RAM
+## ☕ Passo 3 — Java 21 e un po' di RAM
 
-Minecraft `1.21.1` funziona **solo con Java 21** (non con Java 8, 17 o 25).
-
-1. Seleziona l'istanza `Book of Dragons` e clicca a destra su **Edit** (oppure tasto destro → **Edit**).
-2. Nel menu a sinistra clicca su **Settings**.
-3. **Java:**
+1. Seleziona **`Book of Dragons`** e clicca **Edit** (a destra, oppure tasto destro → **Edit**).
+2. Nel menu a sinistra clicca **Settings**.
+3. **Java** (fondamentale!):
    - Spunta **Java installation**.
-   - Clicca **Auto-detect** e scegli una riga che abbia versione **`21.x.x`**.
-   - *Non hai Java 21?* Clicca il bottone **Download Java** dentro Prism (seleziona Java 21) oppure scaricalo da [adoptium.net](https://adoptium.net/temurin/releases/?version=21), poi ripeti **Auto-detect**.
-4. **Memoria (RAM):**
-   - Spunta **Memory**.
-   - Se il tuo PC ha **16 GB o più di RAM:** imposta `Minimum memory allocation: 4096 MiB` e `Maximum memory allocation: 6144 MiB`.
-   - Se il tuo PC ha **8 GB di RAM:** imposta `Minimum: 3072 MiB` e `Maximum: 4096 MiB`.
+   - Clicca **Auto-detect** e scegli una voce che inizi con **`21.`**
+   - *Non ce l'hai?* Clicca **Download Java** lì dentro (scegli Java 21) oppure scaricalo da **[adoptium.net](https://adoptium.net/temurin/releases/?version=21)**, poi riprova **Auto-detect**.
+4. **Memoria (RAM)**:
+   - Spunta **Memory** e regola i numeri così:
+     - 🖥️ **PC con 16 GB+ di RAM:** Minimum **`4096 MiB`** · Maximum **`6144 MiB`**
+     - 💻 **PC con 8 GB di RAM:** Minimum **`3072 MiB`** · Maximum **`4096 MiB`**
 
-*(Non chiudere ancora la finestra Edit: passiamo subito al Passo 4.)*
+> [!TIP]
+> Minecraft `1.21.1` è schizzinoso: vuole **solo Java 21**. Con Java 8, 17 o 25 si offende e non parte!
+
+*(Lascia pure aperta la finestra **Edit**, facciamo subito il Passo 4.)*
 
 ---
 
-## Passo 4 — Attiva l'aggiornamento automatico (Packwiz)
+## 🪄 Passo 4 — La magia degli aggiornamenti automatici (Packwiz)
 
-Questo è il passaggio magico che scarica e tiene aggiornate tutte le mod al posto tuo.
+Questo è il trucco che ti salva la vita: **d'ora in poi non dovrai mai più scaricare mod a mano**.
 
-1. Scarica il file **`packwiz-installer-bootstrap.jar`** da questa pagina:
-   [github.com/packwiz/packwiz-installer-bootstrap/releases/latest](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest)
-2. In Prism Launcher, nella finestra **Edit** dell'istanza, clicca sul pulsante **Folder** (in basso a sinistra). Si aprirà la cartella dell'istanza.
-3. Entra nella sottocartella **`minecraft`** (se non esiste, creala tu oppure avvia l'istanza una volta e richiudila).
-4. Copia il file **`packwiz-installer-bootstrap.jar`** dentro quella cartella **`minecraft`**.
-   - *Controllo veloce:* il percorso deve assomigliare a `.../instances/Book of Dragons/minecraft/packwiz-installer-bootstrap.jar`.
-5. Torna nella finestra **Edit** di Prism Launcher → menu a sinistra **Settings** → scheda **Custom Commands**.
+1. Scarica **`packwiz-installer-bootstrap.jar`** da **[questa pagina](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest)**.
+2. Nella finestra **Edit** di Prism, clicca **Folder** (in basso a sinistra).
+3. Apri la cartella **`minecraft`** *(se ancora non esiste, creala o lancia l'istanza una volta e richiudila)*.
+4. Trascina **`packwiz-installer-bootstrap.jar`** dentro la cartella **`minecraft`**.
+   - *Check veloce:* deve trovarsi in `.../instances/Book of Dragons/minecraft/packwiz-installer-bootstrap.jar`.
+5. Torna in Prism → **Edit → Settings → Custom Commands**.
 6. Spunta **Custom commands**.
-7. Nel campo **Pre-launch command**, copia e incolla **esattamente** questa riga (tutta su una riga, virgolette incluse):
+7. Nel campo **Pre-launch command**, copia e incolla **esattamente** questa riga (virgolette comprese, tutto su una riga sola):
 
 ```text
 "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/francescopietrapertosa-sketch/book-of-dragons-test-v1/main/pack.toml
 ```
 
-8. Clicca **Close**.
+8. Clicca **Close**. 👏
 
-> **Nota importante per il primo avvio (mod CurseForge):**
-> Alcune mod su CurseForge non permettono il download completamente automatico. Se durante l'avvio si apre una finestrella di Packwiz con uno o più link:
-> 1. Clicca ogni link indicato (si aprirà il browser e partirà il download nella tua cartella `Download`).
-> 2. **Non spostare e non rinominare** i file scaricati: lasciali semplicemente nella cartella `Download`.
-> 3. Torna alla finestrella e premi il pulsante per continuare/ricontrollare: Packwiz li prenderà da solo e li metterà al posto giusto!
->
-> *(Una volta scaricate, non dovrai più rifarlo finché quelle specifiche mod non cambiano versione.)*
-
----
-
-## Passo 5 — Connettiti alla rete privata con Tailscale
-
-Il server non è aperto pubblicamente su Internet, ma è raggiungibile in modo sicuro solo dagli amici invitati tramite **Tailscale**.
-
-1. Scarica e installa Tailscale da [tailscale.com/download](https://tailscale.com/download).
-2. Apri Tailscale e crea un **account personale gratuito** (puoi accedere con Google, Microsoft, ecc. — non usare mai l'account dell'admin).
-3. Clicca sul **link di invito (Node Sharing)** che ti ha mandato l'admin del server e accetta la condivisione.
-4. Controlla l'icona di Tailscale vicino all'orologio (in basso a destra su Windows): deve risultare **Connected**.
+> [!IMPORTANT]
+> **Se al primo avvio spunta una finestrella con dei link (mod CurseForge):**  
+> Niente panico! Alcune mod non si lasciano scaricare in silenzio.
+> 1. Clicca ogni link che ti mostra (partirà il download nel browser).
+> 2. **Non spostare e non rinominare** quei file: lasciali nella cartella `Download`.
+> 3. Torna alla finestrella e premi il tasto per continuare: Packwiz li raccatta da solo e li sistema al posto giusto!  
+> *(Lo fai una volta sola e poi basta!)*
 
 ---
 
-## Passo 6 — Avvia il gioco ed entra nel server!
+## 🌐 Passo 5 — Entra nella rete segreta (Tailscale)
 
-1. In Prism Launcher fai doppio clic sull'istanza **`Book of Dragons`** (oppure clicca **Launch**).
-2. La prima volta ci metterà un paio di minuti per scaricare tutte le mod e preparare il gioco: è del tutto normale.
-3. Quando si apre il menu principale di Minecraft:
-   - Vai su **Multiplayer → Add Server**.
+Per sicurezza il server non è spalancato a tutto Internet, ma visibile solo al nostro gruppo tramite **Tailscale**:
+
+1. Scarica e installa **[Tailscale](https://tailscale.com/download)**.
+2. Aprilo e crea il **tuo account personale gratuito** (Google, Microsoft, ecc. — non serve quello dell'admin!).
+3. Apri il **link di invito** che ti manda l'admin e accetta la condivisione.
+4. Guarda l'icona di Tailscale vicino all'orologio di Windows: deve essere **`Connected`** ✅
+
+---
+
+## 🎮 Passo 6 — Decollo!
+
+1. Su Prism Launcher fai doppio clic su **`Book of Dragons`** (o premi **Launch**).
+2. Al primo avvio ci metterà un paio di minuti per scaricare e ordinare tutte le mod: il momento perfetto per prendere da bere 🥤.
+3. Dal menu principale di Minecraft:
+   - **Multiplayer → Add Server**
    - **Server Name:** `Book of Dragons`
-   - **Server Address:** incolla l'indirizzo **`<IP_TAILSCALE>:25565`** che ti ha fornito l'admin (es. `100.x.y.z:25565`).
-   - Clicca **Done**, poi doppio clic sul server per entrare!
+   - **Server Address:** l'indirizzo **`<IP_TAILSCALE>:25565`** che ti ha dato l'admin
+   - Clicca **Done**… e poi **entra!** 🐉🔥
 
-### Come funzionano gli aggiornamenti futuri
-Quando l'admin aggiunge, rimuove o aggiorna una mod, **tu non devi fare nulla di speciale**:
-chiudi Minecraft e riaprilo normalmente da Prism Launcher. Packwiz scaricherà automaticamente solo le modifiche prima che il gioco parta.
+### ♻️ E quando aggiorniamo il modpack?
+**Non devi fare assolutamente nulla.** Chiudi il gioco e riaprilo normalmente: Packwiz controlla se ci sono novità e aggiorna tutto da solo prima che si apra Minecraft. Zero sbatti!
 
 ---
 
-## Problemi comuni e soluzioni rapide (FAQ)
+## 🩺 Pronto Soccorso Draghi (FAQ)
 
-- **Il gioco non si avvia / errore "Unsupported class file major version" o simile**
-  → Controlla il **Passo 3**: devi usare **Java 21** (non Java 8, 17 o 25).
-- **Pre-launch command fallisce / "Unable to access jarfile packwiz-installer-bootstrap.jar"**
-  → Il file `packwiz-installer-bootstrap.jar` non è nel posto giusto. Apri **Edit → Folder → `minecraft`** e verifica che sia proprio dentro `minecraft/` con quel nome esatto (senza `(1)` o estensioni extra come `.jar.zip`).
-- **"Failed to connect to the server" o "Connection timed out"**
-  → Controlla che:
-    1. **Tailscale** sia acceso (**Connected**) sul tuo PC.
-    2. Tu abbia accettato il link di invito dell'admin.
-    3. Il server dell'admin sia acceso in quel momento.
-    4. L'indirizzo inserito finisca con `:25565`.
-- **"You are not white-listed on this server!"**
-  → Manda il tuo nickname **esatto** (maiuscole/minuscole incluse) all'admin per farti aggiungere alla whitelist.
-- **Il gioco va a scatti / pochi FPS**
-  → Nel pacchetto sono già inclusi **Sodium** e **Iris**. Se hai attivato gli shader e il PC fa fatica, premi il tasto **`K`** in gioco per disattivarli (o vai in *Options → Video Settings → Shader Packs*).
-- **Non vedo la mia skin / voglio cambiarla**
-  → Il server usa **SkinRestorer**: puoi usare il comando in chat `/skin set <nome_giocatore>` per impostare la skin che preferisci (anche se giochi con account non-premium).
-- **Devo cambiare la RAM o installare qualcosa dentro `mods/`?**
-  → **No!** Non aggiungere o cancellare mod a mano nella cartella `mods/`, perché Packwiz al lancio successivo riallinea tutto esattamente alla versione del server.
+Clicca su una domanda per aprire la soluzione:
+
+<details>
+<summary><b>❌ Il gioco non parte / errore strano su Java</b></summary>
+<br>
+Torna al <b>Passo 3</b> e assicurati che sia selezionato <b>Java 21</b> (non 8, 17 o 25). Se non compare in Auto-detect, scaricalo da <a href="https://adoptium.net/temurin/releases/?version=21">adoptium.net</a>.
+</details>
+
+<details>
+<summary><b>🧩 Errore "Unable to access jarfile packwiz-installer-bootstrap.jar"</b></summary>
+<br>
+Il file non è nella cartella giusta o ha cambiato nome. Apri <b>Edit → Folder → <code>minecraft</code></b> e controlla che il file sia proprio lì dentro e si chiami esattamente <code>packwiz-installer-bootstrap.jar</code> (niente <code>(1)</code> o <code>.zip</code> in fondo!).
+</details>
+
+<details>
+<summary><b>🔌 "Failed to connect" / "Connection timed out"</b></summary>
+<br>
+Controlla questi 4 classici:
+<ol>
+<li><b>Tailscale</b> è acceso e su <code>Connected</code>?</li>
+<li>Hai accettato il link di invito dell'admin?</li>
+<li>Il server dell'admin è effettivamente acceso in questo momento?</li>
+<li>L'indirizzo finisce con <code>:25565</code>?</li>
+</ol>
+</details>
+
+<details>
+<summary><b>🚧 "You are not white-listed on this server!"</b></summary>
+<br>
+Scrivi all'admin il tuo <b>nickname esatto</b> (maiuscole e minuscole incluse) e fatti aggiungere alla lista VIP dei draghi!
+</details>
+
+<details>
+<summary><b>🐢 Il gioco va a scatti / pochi FPS</b></summary>
+<br>
+Nel pacchetto hai già <b>Sodium</b> e <b>Iris</b>. Se gli shader sono attivi e la tua scheda video chiede pietà, premi <b><code>K</code></b> in gioco per spegnerli al volo (oppure <i>Options → Video Settings → Shader Packs</i>).
+</details>
+
+<details>
+<summary><b>🎭 Non vedo la mia skin / voglio cambiarla</b></summary>
+<br>
+C'è <b>SkinRestorer</b>! Ti basta scrivere in chat: <code>/skin set &lt;nome_giocatore&gt;</code> per indossare la skin che vuoi, anche con account non-premium.
+</details>
+
+<details>
+<summary><b>🛠️ Posso aggiungere o togliere mod a mano nella cartella <code>mods/</code>?</b></summary>
+<br>
+<b>Meglio di no!</b> Packwiz riallinea automaticamente tutto al lancio successivo per tenere tutti uguali al server. Se vuoi proporre una mod nuova, scrivilo all'admin!
+</details>
+
+---
+
+<div align="center">
+
+*Buon viaggio tra i draghi!* 🐲🔥  
+*Se ti blocchi a un passaggio qualsiasi, manda uno screenshot all'admin — ci si aiuta sempre!*
+
+</div>
