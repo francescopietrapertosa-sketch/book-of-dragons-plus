@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🐉 Book of Dragons — Guida Pratica
+# 🐉 Book of Dragons — Guida Anti-Panico
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-5b8c2a?style=for-the-badge&logo=minecraft&logoColor=white)
 ![NeoForge](https://img.shields.io/badge/NeoForge-21.1.266-d86f2d?style=for-the-badge)
@@ -22,7 +22,6 @@ Questa guida ti accompagna **un clic alla volta** per entrare nel server, **anch
 | :--- | :--- |
 | 💻 **Un PC** | Windows (va bene anche macOS/Linux con gli stessi passaggi) |
 | 🧠 **RAM** | Almeno **8 GB** (meglio **16 GB+** per volare felici senza scatti) |
-| 🏷️ **Il tuo Nickname** | Mandalo all'admin (così ti mette in whitelist se è attiva) |
 | 🔑 **Invito Tailscale + IP** | Te li manda direttamente l'admin su WhatsApp/Telegram |
 
 ---
@@ -173,12 +172,6 @@ Controlla questi 4 classici:
 <li>Il server dell'admin è effettivamente acceso in questo momento?</li>
 <li>L'indirizzo finisce con <code>:25565</code>?</li>
 </ol>
-</details>
-
-<details>
-<summary><b>🚧 "You are not white-listed on this server!"</b></summary>
-<br>
-Scrivi all'admin il tuo <b>nickname esatto</b> (maiuscole e minuscole incluse) e fatti aggiungere alla lista VIP dei draghi!
 </details>
 
 <details>
