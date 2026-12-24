@@ -280,3 +280,4 @@ key_key.relics.active_abilities_list:key.keyboard.r:CONTROL
 key_key.aether.open_accessories.desc:key.keyboard.i
 key_key.easy_villagers.pick_up:key.keyboard.v:CONTROL
 key_key.aether.invisibility_toggle.desc:key.keyboard.i:CONTROL
+key_key.rebindnarrator.togglenarrator:key.keyboard.unknown

@@ -1,0 +1,1 @@
+key_key.rebindnarrator.togglenarrator:key.keyboard.unknown

@@ -153,6 +153,7 @@ Per sicurezza il server non è spalancato a tutto Internet, ma visibile solo al 
 
 - **Comandi base Survival (`WASD`, `Spazio`, `Shift`, `Ctrl`, `E`, `Q`, `F`, `1–9`, `Tab`, `Esc`):** invariati.
 - **Tasti Creativa (`C` / `X`) ed effetti armature ProjectE rimosse:** scollegati (`Nessuno`).
+- **Assistente vocale (Narratore `Ctrl+B`):** scorciatoia scollegata in modo permanente (`RebindNarrator` + `Default Options`), così **`Ctrl+B`** apre sempre e solo il *Nuovo Waypoint* di Xaero.
 - **Regola rapida:** **`ALT`** = Zoom · **`CTRL + tasto`** = funzioni secondarie · **tasti periferici IT (`\`, `è`, `ò`, `à`, `ù`)** = menu ed estetica.
 
 | Azione | Mod | Tasto | Note |
