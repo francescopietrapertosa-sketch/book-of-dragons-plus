@@ -499,6 +499,11 @@ hash = "9f0cd1d096b591cb49077fbe4f95a1e24a93354cd9b4d77e74c49af2d29381cf"
 metafile = true
 
 [[files]]
+file = "mods/studious-keybinds.pw.toml"
+hash = "f557c416202cf0d1116fe4f45762d6fac32c0a1c16dee92f14b9d66ec1796edb"
+metafile = true
+
+[[files]]
 file = "mods/supermartijn642-s-config-lib.pw.toml"
 hash = "62bd7012826fdcccf17a089055be67f87fb7335c88e73efc52bc9e51a1bf3188"
 metafile = true
@@ -595,7 +600,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/BookOfDragons_IT_v2.zip"
-hash = "a3b574acc6082b1550ea7cd2c44585af41ece699a2417e31d3943d872e3f8a6f"
+hash = "0d2699b937f51295089166b2913a677050fe93f697e0c3fdae07348b1805830f"
 
 [[files]]
 file = "resourcepacks/dramatic-skys.pw.toml"
