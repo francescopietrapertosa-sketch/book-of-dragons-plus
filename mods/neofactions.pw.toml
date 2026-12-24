@@ -1,0 +1,13 @@
+name = "NeoFactions"
+filename = "factions-1.2.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/7vVgh9zs/versions/BYrzAWC2/factions-1.2.0.jar"
+hash-format = "sha512"
+hash = "37f5f78f260f4148ec17c1eccbc6cbe8e17ceac3fd9ec9284647c08f766e5d4e55de81ffaaa17d6914fa7dbb19a55357856abd972f0607f151422263b0df81fa"
+
+[update]
+[update.modrinth]
+mod-id = "7vVgh9zs"
+version = "BYrzAWC2"

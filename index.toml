@@ -388,6 +388,16 @@ hash = "35acdf433fe8f8599f59975e848efdb717663c2c471d3a5dc18743799795a736"
 metafile = true
 
 [[files]]
+file = "mods/neoessentials.pw.toml"
+hash = "5e16cd4a5966092ec903cb09028c32fd23be6e016df691ec51be49c39fd041ee"
+metafile = true
+
+[[files]]
+file = "mods/neofactions.pw.toml"
+hash = "ecba4da02179f758a4b9985239976ca0f49f9294a56b51a1253901f6bc2db669"
+metafile = true
+
+[[files]]
 file = "mods/netherportalfix.pw.toml"
 hash = "78cf82fda4c8a7ea9556cf4481b43f38762151bcac0a09fd412f82d5f0883cc7"
 metafile = true

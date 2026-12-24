@@ -184,6 +184,23 @@ Per sicurezza il server non è spalancato a tutto Internet, ma visibile solo al 
 
 ---
 
+## 🧭 Comandi Utili sul Server (Home, Teletrasporto e Clan)
+
+Tutti questi comandi sono **lato server**: non devi installare nulla di extra!
+
+| Categoria | Comando | Funzione |
+| :--- | :--- | :--- |
+| **Home & Spawn** | `/sethome [nome]` · `/home [nome]` · `/homes` · `/delhome [nome]` | Salva e raggiungi fino a **5 home personali** |
+| **Home & Spawn** | `/spawn` · `/back` | Torna allo spawn del server o alla posizione precedente |
+| **Coordinate** | `/tppos <x> <y> <z>` | Teletrasporto diretto alle coordinate indicate |
+| **Richiesta TP** | `/tpa <giocatore>` · `/tpahere <giocatore>` | Chiedi di teletrasportarti da qualcuno (o farlo venire da te) |
+| **Richiesta TP** | `/tpaccept` · `/tpdeny` · `/tpacancel` | Accetta, rifiuta o annulla una richiesta di teletrasporto |
+| **Clan** | `/faction create <nome>` · `/faction color <colore>` | Crea il tuo clan e scegli il colore visibile in **chat, TAB e sopra la testa** |
+| **Clan** | `/faction invite <giocatore>` · `/faction accept` | Invita giocatori o accetta un invito |
+| **Clan** | `/faction ac <msg>` · `/faction info` · `/faction list` | Chat privata di clan, info ed elenco dei clan |
+
+---
+
 ## 🩺 Pronto Soccorso Draghi (FAQ)
 
 Clicca su una domanda per aprire la soluzione:
