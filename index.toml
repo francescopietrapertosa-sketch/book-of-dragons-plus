@@ -10,7 +10,7 @@ hash = "b1273f1ce3a731fccc1fcc1094bb61c6f7d5e337e1517161156f1731b9c64a80"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "9033179756bfec6a3054a4090d5eae73bd0802a506e6316b5ee2c7da64bbf111"
+hash = "13630cc521fb753aef56f69b66ae100316f9203540148d9d4e45af13c3aed5ff"
 
 [[files]]
 file = "config/ferritecore-mixin.toml"
@@ -604,7 +604,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "536e4235f0cba9a3c8e8538d365b34f8ad3b4860e0cb09ac8f838b4a3072d276"
+hash = "5107fda3595c0d8f8766043f2d989aa932a39f9ad11f69ed053414e6ddba670c"
 preserve = true
 
 [[files]]

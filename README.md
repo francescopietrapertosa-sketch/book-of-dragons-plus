@@ -149,7 +149,7 @@ Per sicurezza il server non è spalancato a tutto Internet, ma visibile solo al 
 ## ⌨️ Mappatura Tasti (Tastiera Italiana)
 
 > [!TIP]
-> Il file `options.txt` viene distribuito con `preserve = true`: chi entra **per la prima volta** ha già tutti i tasti sistemati, mentre chi gioca già mantiene le proprie personalizzazioni. Usa questa tabella per consultare i tasti o riallinearti se vuoi!
+> Il file `options.txt` viene distribuito con `preserve = true`: chi entra **per la prima volta** ha già tutti i tasti sistemati, mentre chi gioca già mantiene le proprie personalizzazioni. Inoltre **`Default Options`** (`config/defaultoptions/keybindings.txt`) applica automaticamente eventuali nuovi tasti predefiniti anche ai client già esistenti senza toccare le personalizzazioni personali. Usa questa tabella per consultare i tasti o riallinearti se vuoi!
 
 - **Comandi base Survival (`WASD`, `Spazio`, `Shift`, `Ctrl`, `E`, `Q`, `F`, `1–9`, `Tab`, `Esc`):** invariati.
 - **Tasti Creativa (`C` / `X`) ed effetti armature ProjectE rimosse:** scollegati (`Nessuno`).
@@ -172,6 +172,7 @@ Per sicurezza il server non è spalancato a tutto Internet, ma visibile solo al 
 | **Cambia Modalità (Pietra Filosofale)** | ProjectE | **`CTRL + M`** | Combo secondaria |
 | **Ispeziona Spada / Oggetto** | Punchy | **`ò`** / **`à`** | Tasti periferici |
 | **Apri Accessori Aether** | The Aether | **`I`** | Liberato |
+| **Apri Schermata Accessori** | Accessories / Artifacts | **`CTRL + H`** | Liberato da `H` (Fullbright) |
 | **Mostra/Nascondi HUD Inventario** | Inventory HUD+ | **`ù`** | Tasto periferico |
 | **Apri Crafting da Curios** | Crafting on a Stick | **`V`** | Principale |
 | **Raccogli Villager** | Easy Villagers | **`CTRL + V`** | Combo secondaria |
