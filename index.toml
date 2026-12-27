@@ -18,7 +18,7 @@ hash = "b6c85cb392f799ed932ffe8d6051f48a283a0df3f8674acf4f8d89341836e686"
 
 [[files]]
 file = "config/iris.properties"
-hash = "4d8e7fdb430221f0cb61256435c81a95e4c2c244bdb4b728abe445b279a44b88"
+hash = "eff043f9b6cc7e7f121a0b145bb6eeb360a31e8d24a3c664b038bf695f9f4289"
 preserve = true
 
 [[files]]
@@ -35,7 +35,7 @@ hash = "5aa31b08b996d0fe5a0d4206a536a4eb36c5b6ba28481d2c0ff5be56c803ff9d"
 
 [[files]]
 file = "config/sodium-options.json"
-hash = "99ab7a9fbeb99daef12b909e0375bf2620ebc258adc320279a7c7ef499f7467d"
+hash = "331b293bbcd2a40b0ea3c60d51d5991fcc7055495ea42bf0848c377c28c7088a"
 preserve = true
 
 [[files]]
@@ -614,7 +614,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "5107fda3595c0d8f8766043f2d989aa932a39f9ad11f69ed053414e6ddba670c"
+hash = "a6996ed4e565349a766604a75f60edbc56c82ae14bb21628cf87537baf02a2ca"
 preserve = true
 
 [[files]]
@@ -667,11 +667,6 @@ hash = "83642feea1a7bc38eb1727b4356515735212655d0eed74066c423837dd2cc6bd"
 metafile = true
 
 [[files]]
-file = "resourcepacks/motschen-s-better-leaves.pw.toml"
-hash = "eb0b5f269171cd5b891d9bdf2c5da89698e21a71ffec1172ead75bc19411cbdc"
-metafile = true
-
-[[files]]
 file = "resourcepacks/torches-reimagined.pw.toml"
 hash = "e9f2da19131a19120af58713e31f2bdf34f2776b6920ebf28f36e39fa036905b"
 metafile = true
@@ -696,3 +691,53 @@ hash = "019b806ff7751c31b3351ea7197b78edaa96390fd35c964f37b24983d5c105ba"
 [[files]]
 file = "config/xaero/world-map/profiles/default.cfg"
 hash = "126facbc947cbee7f5059f157ebcaf02c65a380b64f89fd9a6388cd3d4bb1aa9"
+
+[[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "039e611740e4495025891315da7e89779e5aee9243591a6b06e2c02b36075abf"
+metafile = true
+
+[[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "03e0f9ad9cc9d5376496eb72566890aa32cfbbaa94dedea6588dc6d841e94121"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "55cf3901bb1435774865a888c43ccc954fd42baddc8498f74ce1af7810a050dd"
+metafile = true
+
+[[files]]
+file = "mods/particle-core.pw.toml"
+hash = "7333c29c224d843384e26b2c7d9af1d31dada870d776fb1ad8f3d8c3040b313d"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "48a99b61df2a0b57c1cc34cd06a3abcefcb01dad07a8c441c55e05b2e719a849"
+metafile = true
+
+[[files]]
+file = "mods/scalablelux.pw.toml"
+hash = "9d9330972174ff5c68779f15ecd7023b357eb2e0a5bdc99b63ca7768e90616f1"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "7a30ecc75cffce478cfc5def3a8be5beb4d1cfebab075c4639f579e530e79b24"
+metafile = true
+
+[[files]]
+file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
+hash = "dd2b23fc7c9523117c44e01d6b4ad918bb9a2d63e32d886e39bfc480dad84956"
+metafile = true
+
+[[files]]
+file = "shaderpacks/mellow.pw.toml"
+hash = "61d64fa9d3d8ff6e03630a4e5358c1517afc66c074e868d7d9ab1e2c8c7dd7c8"
+metafile = true
+
+[[files]]
+file = "shaderpacks/miniature-shader.pw.toml"
+hash = "ef5725a80fad1f9ffe4715a36772e12bf1ca0415894016fc834b0014beba1455"
+metafile = true
