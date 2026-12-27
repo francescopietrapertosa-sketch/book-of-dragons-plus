@@ -614,7 +614,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "a6996ed4e565349a766604a75f60edbc56c82ae14bb21628cf87537baf02a2ca"
+hash = "0e2170aa111f59254b668c11d41218e280d5f8d9e0c19260500bbdc0a87bbe64"
 preserve = true
 
 [[files]]
@@ -623,8 +623,8 @@ hash = "17ea105b98d79a0be6ce20da3304f9ed1398c5d9d3ad24cea2c914a109ede78e"
 metafile = true
 
 [[files]]
-file = "resourcepacks/BookOfDragons_IT_v2.zip"
-hash = "7f5aa88089c3112a98a45692d325412d3f0dbd88ecef33a8edc529525e84747e"
+file = "resourcepacks/BookOfDragons_IT.zip"
+hash = "dee1ae944a7a57b948a54a4b231c31ef2711e9a5bb16072216a6cfbfb796dd75"
 
 [[files]]
 file = "resourcepacks/dramatic-skys.pw.toml"
