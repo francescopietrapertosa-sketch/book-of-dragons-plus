@@ -624,7 +624,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/BookOfDragons_IT_v2.zip"
-hash = "0d2699b937f51295089166b2913a677050fe93f697e0c3fdae07348b1805830f"
+hash = "62a10f14ec35691e34146841190391904851bc6d9113d29dd954660b14730488"
 
 [[files]]
 file = "resourcepacks/dramatic-skys.pw.toml"
@@ -680,3 +680,19 @@ metafile = true
 file = "shaderpacks/complementary-shaders-reimagined.pw.toml"
 hash = "5c17de8161b06a10dbd8e59645e7d7edfc583054009b5a787086d5f4fb1a77f1"
 metafile = true
+
+[[files]]
+file = "config/InventoryHUD/curios.json"
+hash = "e2f2cad1d4b1f447b5ea5b97682cab23dc9108392fa78ceb23f29368aa3bab44"
+
+[[files]]
+file = "config/inventoryhud-client.toml"
+hash = "dbd4bba1b23de3fcf1ee00e5a3aa80e6edbccfcd8bbef4bb13cfd4789161bf18"
+
+[[files]]
+file = "config/xaero/minimap/profiles/default.cfg"
+hash = "019b806ff7751c31b3351ea7197b78edaa96390fd35c964f37b24983d5c105ba"
+
+[[files]]
+file = "config/xaero/world-map/profiles/default.cfg"
+hash = "126facbc947cbee7f5059f157ebcaf02c65a380b64f89fd9a6388cd3d4bb1aa9"
