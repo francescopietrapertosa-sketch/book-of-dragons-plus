@@ -99,7 +99,7 @@ metafile = true
 
 [[files]]
 file = "mods/book-of-dragons.pw.toml"
-hash = "f5b3ec2cd8918bead12de30efac8b306055f29740a620e668848acec540c5dea"
+hash = "a59a0521db7eaf5b8b019567f32a37338701235e470725dbf49d5376627d2577"
 metafile = true
 
 [[files]]
@@ -254,7 +254,7 @@ metafile = true
 
 [[files]]
 file = "mods/fauna-engine.pw.toml"
-hash = "6251919333accc36c227e950bad46a7c811d8ebf493e36ea9e4ec5aeea400237"
+hash = "16e4b605b45af9b49142e9faea81859bc7ce4d3261351d8c97119faf28558911"
 metafile = true
 
 [[files]]
